@@ -1,236 +1,355 @@
- .order-page {
-            background-image: url('images/order.jpg'); 
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-        }
-        .home-page {
-            background-image: url('images/home.jpg'); 
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-        }
-        .job-page {
-            background-image: url('images/jobs.jpg'); 
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-        }
-        .about-page {
-            background-image: url('images/about.jpg'); 
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-        }
-        .car-page {
-            background-image: url('images/bcars.jpg'); 
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-        }
-        .nav-links{
-            background-color: rgb(250, 59, 59);
-            display: flex;
-            border-radius: 5px;
-            justify-content: space-around;
-            padding: 15px;
-            list-style: none;
-        }
-        .signature{
-            text-align: right;
-            font-family: Arial, sans-serif;
-            color: beige;
-        }
-        .logo-container h1{
-            text-align: right;
-            font-family: 'Times New Roman', Times, serif;
-            font-size: 40px;
-        }
+/* TRG Auto Company - shared responsive styles */
+:root {
+  --primary: #fa3b3b;
+  --nav-text: #ffffff;
+  --accent: #e7f972;
+  --card: #cbeff6;
+}
 
-        a {
-            text-decoration: none;
-            color: rgb(160, 245, 136);
-            cursor: pointer;
-        }
-        h2{
-            text-align: center;
-            font-size: 30px;
-            color: #e7f972;
-        }
-        .card h2{
-            text-align: center;
-            font-size: 20px;
-            color: black;
-        }
-        .tract {
-            display: flex;
-            justify-content: center;
-            gap: 90px;
-            margin: 20px 0;
-        }
-        .tract img{
-            width: 150px;
-            height: auto;
-            border-radius: 8px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-        }
-        .tract video{
-            width: 180px;
-            height: 150px;
-            border-radius: 8px;
-        }
-        button{
-            display: block;
-            margin-left: auto;
-            padding: 10px;
-        }
-        .button-row {
-             text-align: right;
-             margin: 20px;
-        }
-        .button-link {
-             display: inline-block;
-             padding: 10px 16px;
-             border-radius: 8px;
-             background-color: rgb(239, 248, 166);
-        }
-        .card {
-            max-width: 600px;
-            margin: 24px auto;
-            padding: 15px;
-            background-color: rgb(203, 239, 246);
-            border: 1px solid black;
-            border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-        }
+html {
+  scroll-behavior: smooth;
+}
 
-        .card p {
-            line-height: 1.0;
-        }
-        @media (max-width: 600px) {
-            .card {
-                padding: 18px;
-            }
-        }
-       .logo {
-            display: block; 
-            margin: 0 auto;
-            width: 150px;
-            height: 90px;
-            border-radius: 8px;
-       }
-       .tia{
-        display: flex;
-        justify-content: space-between;
-       }
-       *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-       }
-       .logo-container {
-            display: flex;
-            width: 100%;
-            padding: 5px;
-            align-items: center;
-            margin-right: auto;
-            gap: 20px;
-            background-image: url('images/bloog.jpg');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-        }
-        .logo-container h1 {
-            font-size: 50px;
-            color: beige;
-        }
-        .footer-links {
-            background-color: rgb(14, 1, 1);
-            color: beige;
-            text-align: center;
-            gap: 0px;
-            margin-bottom: 0px;
-            box-sizing: border-box;
-            width: 100%;
-            padding: 1px;
-            display: flex;
-            justify-content: space-between;
-        }
-       form .card { 
-        background-color: rgb(242, 245, 247);
-        max-width: 400px;
-        justify-content: center;
-       }
-      form button {
-       display: block;
-       width: 90px;
-       border-radius: 8px;
-       background-color: rgb(182, 201, 243);
-    
-       }
-       
-       label{
-        font-size: large;
-        font-weight: bold;
-       }
-       input{
-        border-radius: 8px;
-        width: 250px;
-        height: 40px;
-        border: 1px solid black;
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 
-       }
-       .images{
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 15px;
-        border-radius: 10px;
-       }
-       .car {
-        transition: transform 0.25s ease, box-shadow 0.25s ease;
-       }
-       .car:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-       }
-       .car img{
-        border-radius: 8px;
-        width: 100%;
-        height: 150px;
-        object-fit: cover;
-       }
-       .car img:hover {
-        transform: none;
-        box-shadow: none;
-       }
-       .car p{
-        font-weight: bold;
-        margin: 2px;
-        color: rgb(192, 233, 244);
-       }
-       .responsibilities {
-        width: 600px;
-        margin: 20px auto;
-        padding: 15px;
-        background-color: rgb(203, 239, 246);
-        border: 1px solid black;
-        border-radius: 10px;
-        
-       }
+.order-page { background-image: url('images/order.jpg'); }
+.home-page { background-image: url('images/home.jpg'); }
+.job-page { background-image: url('images/jobs.jpg'); }
+.about-page { background-image: url('images/about.jpg'); }
+.car-page { background-image: url('images/bcars.jpg'); }
 
-       img:not(.logo) {
-        transition: transform 0.25s ease, box-shadow 0.25s ease;
-       }
+.tia {
+  width: 100%;
+}
 
-       img:not(.logo):hover {
-        transform: translateY(-8px);
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-       }
-       
-       
-       
+.logo-container {
+  display: flex;
+  width: 100%;
+  min-height: 110px;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 16px;
+  background-image: url('images/bloog.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.logo {
+  display: block;
+  width: 150px;
+  max-width: 30%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.logo-container h1,
+.tia h1 {
+  flex: 1;
+  color: beige;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  text-align: right;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px;
+  margin: 0;
+  list-style: none;
+  background-color: var(--primary);
+  border-radius: 5px;
+}
+
+.nav-links li {
+  flex: 1 1 100px;
+  text-align: center;
+}
+
+.nav-links a {
+  display: block;
+  min-height: 44px;
+  padding: 10px 8px;
+  color: var(--nav-text);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a.active {
+  background: rgba(0, 0, 0, 0.18);
+  outline: 2px solid transparent;
+}
+
+h2 {
+  margin: 20px 16px;
+  text-align: center;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  color: var(--accent);
+}
+
+.card h2,
+.responsibilities h2 {
+  color: #111;
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+}
+
+.card,
+.responsibilities {
+  width: min(600px, calc(100% - 32px));
+  margin: 24px auto;
+  padding: 16px;
+  background-color: var(--card);
+  border: 1px solid #111;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.card p {
+  line-height: 1.5;
+}
+
+.tract {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  align-items: center;
+  gap: 16px;
+  width: min(900px, calc(100% - 32px));
+  margin: 20px auto;
+}
+
+.tract img,
+.tract video {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.tract video {
+  max-height: 240px;
+}
+
+.button-row {
+  margin: 20px;
+  text-align: right;
+}
+
+button,
+.button-link {
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.button-link {
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: rgb(239, 248, 166);
+  color: #111;
+  text-decoration: none;
+}
+
+form {
+  width: min(400px, calc(100% - 32px));
+  margin: 0 auto 24px;
+}
+
+form .card {
+  width: 100%;
+  background-color: rgb(242, 245, 247);
+}
+
+label {
+  display: block;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px;
+  border: 1px solid #111;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+form button {
+  width: 100%;
+  margin-top: 8px;
+  background-color: rgb(182, 201, 243);
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto 24px;
+}
+
+.car {
+  min-width: 0;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.88);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.car:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.car img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.car p {
+  margin: 8px 2px 2px;
+  color: #153a43;
+  font-weight: bold;
+  text-align: center;
+}
+
+.responsibilities {
+  padding: 15px 15px 15px 32px;
+  background-color: var(--card);
+  list-style-position: inside;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 24px;
+  padding: 12px 16px;
+  background-color: rgb(14, 1, 1);
+  color: beige;
+  text-align: center;
+}
+
+.footer-links p {
+  flex: 1;
+}
+
+.signature {
+  flex: 1;
+  text-align: right;
+  color: beige;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+img:not(.logo) {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+img:not(.logo):hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+@media (hover: none) {
+  img:not(.logo):hover,
+  .car:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-container {
+    min-height: 84px;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .logo {
+    width: 90px;
+    height: 60px;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .nav-links li {
+    flex: 1 1 calc(33.333% - 8px);
+  }
+
+  .nav-links a {
+    padding: 8px 4px;
+  }
+
+  .tract {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .images {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .car {
+    padding: 6px;
+  }
+
+  .car img {
+    height: 140px;
+  }
+
+  .card,
+  .responsibilities {
+    width: calc(100% - 24px);
+  }
+
+  .footer-links {
+    flex-direction: column;
+  }
+
+  .signature {
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav-links li {
+    flex-basis: calc(50% - 8px);
+  }
+
+  .images {
+    grid-template-columns: 1fr;
+  }
+}
